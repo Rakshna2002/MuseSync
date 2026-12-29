@@ -102,7 +102,7 @@ MuseSync lives in the system tray. The tray menu can show the window, hide it, t
 
 ### Option A – Installer (recommended)
 
-1. Open the [**Releases**](../../releases) page of this repository.
+1. Open the [**Releases**](https://github.com/Rakshna2002/MuseSync/releases) page of this repository.
 2. Download `MuseSync-Setup-x64.exe` from the newest release.
 3. Run the file. The installer:
    - installs for the current user, so no administrator prompt,
@@ -114,7 +114,7 @@ MuseSync lives in the system tray. The tray menu can show the window, hide it, t
 
 ### Option B – Portable folder
 
-1. Download `MuseSync-Portable-x64.zip` from the [**Releases**](../../releases) page.
+1. Download `MuseSync-Portable-x64.zip` from the [**Releases**](https://github.com/Rakshna2002/MuseSync/releases) page.
 2. Extract the zip.
 3. Open the `MuseSync-Portable` folder and run `MuseSync.exe`.
 4. Keep all files in the folder together.
